@@ -1,0 +1,1 @@
+All rights reserved by [Parkano](http://Parkano.com)
